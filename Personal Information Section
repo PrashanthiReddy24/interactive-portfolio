@@ -1,0 +1,15 @@
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hi, I'm Prashanthi 👋</h1>
+    <p class="tagline">AI Student | Frontend Explorer</p>
+    <p>I love building clean interfaces and meaningful user experiences.</p>
+
+    <div class="facts">
+      <span>💻 Python | Java</span>
+      <span>🎓 AI Undergraduate</span>
+      <span>🎨 UI Enthusiast</span>
+    </div>
+  </div>
+
+  <img src="assets/avatar.png" class="avatar">
+</section>
